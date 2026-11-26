@@ -176,6 +176,14 @@ npm run build
 
 ---
 
+## 📌 Portfolio Summary
+- **Project**: QuoteKaro — Hyperlocal Home-Services Bidding Marketplace
+- **Stack**: Flutter (Dart), React 18 + Vite, Node.js, Express, PostgreSQL 16, Razorpay
+- **Key Highlights**: Blended-score bidding engine, instant emergency auto-matching, append-only prepaid wallet ledger with 10% commission deduction, HMAC-verified Razorpay webhooks, and an RBAC-protected admin portal for KYC & dispute resolution.
+- **Quality & Testing**: 32 backend Jest test suites (241 tests) and 24 Flutter widget test groups.
+
+---
+
 ## 📜 Academic Attribution
 **MIT ADT University — Project-Based Learning (PBL)**  
 QuoteKaro Home Services Marketplace Platform  

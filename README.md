@@ -190,6 +190,7 @@ npm run build
 - **Stack**: Flutter (Dart), React 18 + Vite, Node.js, Express, PostgreSQL 16, Razorpay
 - **Key Highlights**: Blended-score bidding engine, instant emergency auto-matching, append-only prepaid wallet ledger with 10% commission deduction, HMAC-verified Razorpay webhooks, and an RBAC-protected admin portal for KYC & dispute resolution.
 - **Quality & Testing**: 32 backend Jest test suites (241 tests) and 24 Flutter widget test groups.
+- **Live Deployments**: [Backend API (Render)](https://quotekaro-backend.onrender.com) | [Admin Portal (Vercel)](https://quotekaro-phi.vercel.app)
 
 ---
 

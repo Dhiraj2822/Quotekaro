@@ -13,6 +13,15 @@ QuoteKaro connects urban homeowners with vetted local service professionals acro
 
 ---
 
+## 🔄 Platform Workflow
+
+1. **Request & Match**: Customers post a service job (planned or urgent); nearby KYC-verified providers with at least ₹100 wallet balance submit quotes, while urgent requests auto-match the closest available provider.
+2. **Compare & Book**: Quotes are ranked by a blended score (rating, price, and distance) so customers can compare and confirm a booking.
+3. **Verify & Execute**: Service start and completion are verified with 6-digit OTPs and before/after proof-of-work photos.
+4. **Settle & Rate**: A flat 10% commission is auto-deducted from the provider's prepaid wallet ledger for both cash and Razorpay payments, followed by 3-axis customer ratings.
+
+---
+
 ## 🏗️ Architecture & Technology Stack
 
 ```
@@ -191,6 +200,4 @@ QuoteKaro Home Services Marketplace Platform
 
 ---
 
-## 👥 Contributors
-- [**Dhiraj2822**](https://github.com/Dhiraj2822)
-- [**Aryannn09**](https://github.com/Aryannn09)
+

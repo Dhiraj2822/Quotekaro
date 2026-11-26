@@ -192,5 +192,5 @@ QuoteKaro Home Services Marketplace Platform
 ---
 
 ## 👥 Contributors
-- **Dhiraj2822**
-- **Aryannn09**
+- [**Dhiraj2822**](https://github.com/Dhiraj2822)
+- [**Aryannn09**](https://github.com/Aryannn09)

@@ -188,3 +188,9 @@ npm run build
 **MIT ADT University — Project-Based Learning (PBL)**  
 QuoteKaro Home Services Marketplace Platform  
 *All 9 Modules completed in full compliance with specification.*
+
+---
+
+## 👥 Contributors
+- **Dhiraj2822**
+- **Aryannn09**
